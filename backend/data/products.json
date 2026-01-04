@@ -1,0 +1,22 @@
+{
+  "white bread": {
+    "category": "bakery",
+    "healthier_alt": "brown bread"
+  },
+  "soda": {
+    "category": "beverage",
+    "healthier_alt": "fresh juice or water"
+  },
+  "chips": {
+    "category": "snack",
+    "healthier_alt": "nuts or popcorn"
+  },
+  "candy": {
+    "category": "candy",
+    "healthier_alt": "fruit"
+  },
+  "whole milk": {
+    "category": "dairy",
+    "healthier_alt": "skim milk or almond milk"
+  }
+}
